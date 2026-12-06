@@ -17,12 +17,15 @@ using hand gestures from the webcam and offline voice commands.
 
 | Command | Action |
 |---|---|
-| play | Play / Pause (toggle) |
-| pause | Play / Pause (toggle) |
-| volume up | Volume up |
-| volume down | Volume down |
+| play, pause | Play / Pause (toggle) |
+| volume up, volume high, up, high | Volume up |
+| volume down, volume low, down, low | Volume down |
+| next | Next track |
+| back | Previous track |
 
 Play and pause both send the same media key, so they toggle playback.
+Very short commands (up, down, high, low) can be picked up from background
+speech, so use them in a quiet place.
 
 ## Requirements
 
